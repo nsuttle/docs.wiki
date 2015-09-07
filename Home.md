@@ -1,4 +1,4 @@
-Test Naming Conventions
+### Test Naming Conventions
 
 * TestDox ( Chris Stevenson )
   * A "object" can do X
@@ -8,7 +8,9 @@ Test Naming Conventions
             @Test
             public void canDoX() {...}
 
+### Why Test
 
+* Test suites protect us from ourselves providing a safety net and feedback loop
 
 
 
