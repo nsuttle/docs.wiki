@@ -3,10 +3,10 @@ Test Naming Conventions
 * TestDox ( Chris Stevenson )
   * A <object> can do X
 
-        public class <object> {
+            public class <object> {
 
-        @Test
-        public void canDoX() {...}
+            @Test
+            public void canDoX() {...}
 
 
 
